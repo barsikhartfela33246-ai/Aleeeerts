@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Alerts Overlay (SAFE)</title>
+  <style>
+    body { margin: 0; overflow: hidden; background: transparent; }
+    iframe { position: absolute; border: none; width: 100%; height: 100%; }
+    #streamlabs { z-index: 2; }
+    #donationalerts { z-index: 3; }
+    #goal {
+      position: absolute;
+      bottom: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 80%;
+      height: 60px;
+      z-index: 4;
+    }
+  </style>
+</head>
+<body>
+  <!-- Streamlabs Alerts (PLACEHOLDER) -->
+  <iframe id="streamlabs" src="https://streamlabs.com/alert-box/v3/D164F9FEFE53B5D54CFC1242CCC02303BB421BC8E2DB92F3CFC49212693D2DE96A93825B7E40562446980681FF9D13A28744A536B7BC931A761A83EA223B0A2FFFFBF6FFD46A2C080FD7C0739D836F66E7B57C742AE6270502E897900AE93C50DEFEFA3F3554FA78FE2300F27DB07B4E11446CCE249022FB3A8B7F576D"></iframe>
+
+  <!-- DonationAlerts Alerts (PLACEHOLDER) -->
+  <iframe id="donationalerts" src="https://www.donationalerts.com/widget/alerts?group_id=1&"></iframe>
+
+  <!-- Goal Bar (PLACEHOLDER) -->
+  <iframe id="goal" src="https://www.donationalerts.com/widget/goal/9169132?token=zUUFhcy4issY4USTOKCO"></iframe>
+</body>
+</html>
